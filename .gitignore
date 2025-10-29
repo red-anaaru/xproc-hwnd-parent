@@ -1,0 +1,5 @@
+xprochwndtracker/*
+.vs/*
+x64/*
+Win32/*
+*.vcxproj.user
